@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training Hall Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.png" alt="Methods Logo">
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="SOLUTIONS.html">Solutions</a>
+      <a href="OFFERS.html" class="active">Offers</a>
+      <a href="ABOUT.html">About</a>
+      <a href="CONTACT.html">Contact</a>
+    </nav>
+    <button id="theme-toggle">🌙</button>
+  </header>
+
+  <!-- ===== ROOM DETAILS ===== -->
+  <section class="room-details">
+    <h1>Training Hall</h1>
+    <img src="6cc0e7e0-0d17-4580-9482-e0b2752a6c04.jpeg" alt="Training Hall" class="room-img">
+    <p class="price">EGP 100 / hour</p>
+
+    <form class="booking-form">
+      <label for="name">Full Name *</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mobile">Mobile *</label>
+      <input type="tel" id="mobile" name="mobile" required>
+
+      <label for="hours">Select Hours *</label>
+      <select id="hours" name="hours" required>
+        <option value="">-- Select --</option>
+        <option value="1">1 Hour</option>
+        <option value="2">2 Hours</option>
+        <option value="3">3 Hours</option>
+        <option value="4">4 Hours</option>
+        <option value="5">5 Hours</option>
+        <option value="6">6 Hours</option>
+        <option value="7">7 Hours</option>
+        <option value="8">8 Hours</option>
+        <option value="9">9 Hours</option>
+        <option value="10">10 Hours</option>
+        <option value="11">11 Hours</option>
+        <option value="12">12 Hours</option>
+        <option value="13">13 Hours</option>
+        <option value="14">14 Hours</option>
+        <option value="15">15 Hours</option>
+        <option value="16">16 Hours</option>
+        <option value="17">17 Hours</option>
+        <option value="18">18 Hours</option>
+        <option value="19">19 Hours</option>
+        <option value="20">20 Hours</option>
+        <option value="21">21 Hours</option>
+        <option value="22">22 Hours</option>
+        <option value="23">23 Hours</option>
+        <option value="24">24 Hours</option>
+
+
+      </select>
+
+      <label for="notes">Notes</label>
+      <textarea id="notes" name="notes" rows="4" placeholder="Write any special requests..."></textarea>
+
+      <button type="submit" class="btn">Confirm Booking</button>
+    </form>
+
+    <p class="notice">⚠️ Minimum booking is 1 hour.</p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2025 Methods Business Solutions. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
